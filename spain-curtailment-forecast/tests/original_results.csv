@@ -1,0 +1,85 @@
+block,target,horizon,model,metric,value
+forecast,Solar,1h,Decision Tree,MAE,1003.847
+forecast,Solar,1h,Decision Tree,RMSE,1844.628
+forecast,Solar,3h,Decision Tree,MAE,1595.547
+forecast,Solar,3h,Decision Tree,RMSE,2783.524
+forecast,Solar,1h,KNN,MAE,623.073
+forecast,Solar,1h,KNN,RMSE,1179.727
+forecast,Solar,3h,KNN,MAE,1187.206
+forecast,Solar,3h,KNN,RMSE,2220.618
+forecast,Solar,1h,Random Forest,MAE,512.851
+forecast,Solar,1h,Random Forest,RMSE,945.471
+forecast,Solar,3h,Random Forest,MAE,788.052
+forecast,Solar,3h,Random Forest,RMSE,1486.270
+forecast,Solar,1h,XGBoost,MAE,405.488
+forecast,Solar,1h,XGBoost,RMSE,739.095
+forecast,Solar,3h,XGBoost,MAE,730.718
+forecast,Solar,3h,XGBoost,RMSE,1331.314
+forecast,Wind,1h,Decision Tree,MAE,724.552
+forecast,Wind,1h,Decision Tree,RMSE,948.002
+forecast,Wind,3h,Decision Tree,MAE,1253.411
+forecast,Wind,3h,Decision Tree,RMSE,1592.613
+forecast,Wind,1h,KNN,MAE,704.310
+forecast,Wind,1h,KNN,RMSE,945.180
+forecast,Wind,3h,KNN,MAE,1204.876
+forecast,Wind,3h,KNN,RMSE,1585.983
+forecast,Wind,1h,Random Forest,MAE,397.161
+forecast,Wind,1h,Random Forest,RMSE,559.265
+forecast,Wind,3h,Random Forest,MAE,954.346
+forecast,Wind,3h,Random Forest,RMSE,1258.116
+forecast,Wind,1h,XGBoost,MAE,400.464
+forecast,Wind,1h,XGBoost,RMSE,566.894
+forecast,Wind,3h,XGBoost,MAE,945.511
+forecast,Wind,3h,XGBoost,RMSE,1239.359
+forecast,Load,1h,Decision Tree,MAE,1605.588
+forecast,Load,1h,Decision Tree,RMSE,2102.974
+forecast,Load,3h,Decision Tree,MAE,2253.321
+forecast,Load,3h,Decision Tree,RMSE,2794.462
+forecast,Load,1h,KNN,MAE,615.632
+forecast,Load,1h,KNN,RMSE,865.105
+forecast,Load,3h,KNN,MAE,941.241
+forecast,Load,3h,KNN,RMSE,1338.736
+forecast,Load,1h,Random Forest,MAE,485.575
+forecast,Load,1h,Random Forest,RMSE,653.280
+forecast,Load,3h,Random Forest,MAE,774.822
+forecast,Load,3h,Random Forest,RMSE,1045.889
+forecast,Load,1h,XGBoost,MAE,412.623
+forecast,Load,1h,XGBoost,RMSE,545.849
+forecast,Load,3h,XGBoost,MAE,656.253
+forecast,Load,3h,XGBoost,RMSE,881.235
+curtailment,curt,1h,Decision Tree,Accuracy,0.969
+curtailment,curt,1h,Decision Tree,F1,0.650
+curtailment,curt,1h,Decision Tree,ROC_AUC,0.974
+curtailment,curt,1h,KNN,Accuracy,0.967
+curtailment,curt,1h,KNN,F1,0.092
+curtailment,curt,1h,KNN,ROC_AUC,0.676
+curtailment,curt,1h,Random Forest,Accuracy,0.976
+curtailment,curt,1h,Random Forest,F1,0.494
+curtailment,curt,1h,Random Forest,ROC_AUC,0.991
+curtailment,curt,1h,XGBoost,Accuracy,0.978
+curtailment,curt,1h,XGBoost,F1,0.451
+curtailment,curt,1h,XGBoost,ROC_AUC,0.995
+curtailment,curt,3h,Decision Tree,Accuracy,0.975
+curtailment,curt,3h,Decision Tree,F1,0.526
+curtailment,curt,3h,Decision Tree,ROC_AUC,0.914
+curtailment,curt,3h,KNN,Accuracy,0.964
+curtailment,curt,3h,KNN,F1,0.030
+curtailment,curt,3h,KNN,ROC_AUC,0.642
+curtailment,curt,3h,Random Forest,Accuracy,0.973
+curtailment,curt,3h,Random Forest,F1,0.169
+curtailment,curt,3h,Random Forest,ROC_AUC,0.964
+curtailment,curt,3h,XGBoost,Accuracy,0.969
+curtailment,curt,3h,XGBoost,F1,0.000
+curtailment,curt,3h,XGBoost,ROC_AUC,0.979
+scenario,Base,1h,XGBoost,mean_probability,0.01239
+scenario,Base,1h,XGBoost,share_hours_above_threshold,0.00949
+scenario,PV +20%,1h,XGBoost,mean_probability,0.01249
+scenario,PV +20%,1h,XGBoost,share_hours_above_threshold,0.00949
+scenario,Wind +20%,1h,XGBoost,mean_probability,0.01107
+scenario,Wind +20%,1h,XGBoost,share_hours_above_threshold,0.00782
+scenario,Load +10%,1h,XGBoost,mean_probability,0.01138
+scenario,Load +10%,1h,XGBoost,share_hours_above_threshold,0.00782
+scenario,Interconnection -30%,1h,XGBoost,mean_probability,0.01245
+scenario,Interconnection -30%,1h,XGBoost,share_hours_above_threshold,0.01005
+scenario,Worst case,1h,XGBoost,mean_probability,0.01259
+scenario,Worst case,1h,XGBoost,share_hours_above_threshold,0.01061

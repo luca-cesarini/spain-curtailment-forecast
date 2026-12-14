@@ -1,0 +1,7 @@
+scenario,mean_probability,share_hours_above_threshold
+Base,0.012780,0.010609
+PV +20%,0.012753,0.009492
+Wind +20%,0.011206,0.008375
+Load +10%,0.012059,0.010050
+Interconnection -30%,0.013446,0.012284
+Worst case,0.012196,0.009492

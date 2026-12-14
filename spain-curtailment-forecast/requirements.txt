@@ -1,0 +1,13 @@
+# Tested with Python 3.13. Versions match the original course environment where known
+# (xgboost 3.1.1, numpy 2.3.3, scipy 1.16.1) and its release period (late 2025).
+pandas==2.3.3
+numpy==2.3.3
+scipy==1.16.1
+scikit-learn==1.7.2
+xgboost==3.1.1
+xarray==2025.10.1
+netCDF4==1.7.2
+dask==2025.10.0
+openpyxl==3.1.5
+holidays==0.84
+matplotlib==3.10.7

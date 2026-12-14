@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data that may not be redistributed (download it yourself, see data/README.md)
+data/raw/omie/
+data/raw/mibgas/
+data/raw/eex/
+# Large raw ERA5 downloads (only the Spain-average series are committed)
+data/raw/era5/era5_*_20[0-9][0-9].nc
+!data/raw/era5/*_spain_hourly*_2023_2025.nc
+data/raw/era5/*_rebuilt.nc
+# Generated files (they contain OMIE, MIBGAS and EEX prices)
+data/interim/
+data/processed/
+data/reference/

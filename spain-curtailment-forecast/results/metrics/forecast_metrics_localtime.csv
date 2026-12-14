@@ -1,0 +1,25 @@
+target,horizon,model,MAE,RMSE
+Solar,1h,Decision Tree,1003.8470,1844.6281
+Solar,1h,KNN,623.0727,1179.7268
+Solar,1h,Random Forest,512.9917,945.5687
+Solar,1h,XGBoost,417.7287,754.2975
+Solar,3h,Decision Tree,1595.5476,2783.5238
+Solar,3h,KNN,1187.2060,2220.6179
+Solar,3h,Random Forest,788.0305,1486.2675
+Solar,3h,XGBoost,732.3178,1336.6713
+Wind,1h,Decision Tree,724.5524,948.0056
+Wind,1h,KNN,704.3101,945.1800
+Wind,1h,Random Forest,397.5458,559.8670
+Wind,1h,XGBoost,390.3745,558.0252
+Wind,3h,Decision Tree,1253.4112,1592.6149
+Wind,3h,KNN,1204.8758,1585.9827
+Wind,3h,Random Forest,954.5096,1257.8897
+Wind,3h,XGBoost,935.9918,1237.2622
+Load,1h,Decision Tree,1604.1991,2101.7903
+Load,1h,KNN,615.6322,865.1048
+Load,1h,Random Forest,484.8908,652.0643
+Load,1h,XGBoost,399.5865,534.7418
+Load,3h,Decision Tree,2253.3304,2794.4711
+Load,3h,KNN,941.2408,1338.7358
+Load,3h,Random Forest,775.4291,1046.2528
+Load,3h,XGBoost,667.4378,897.1696
