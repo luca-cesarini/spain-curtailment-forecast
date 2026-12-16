@@ -87,7 +87,7 @@ The clean code reproduces the course results exactly where the platform allows i
 Python 3.13.
 
 ```bash
-git clone https://github.com/<your-user>/spain-curtailment-forecast.git
+git clone https://github.com/luca-cesarini/spain-curtailment-forecast.git
 cd spain-curtailment-forecast
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
