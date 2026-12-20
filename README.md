@@ -1,5 +1,10 @@
 # Curtailment risk in the Spanish renewable energy transition: a forecasting model
 
+> **Status (December 2026):** this is version 1, the cleaned course project. A review found
+> data-handling issues (time zones, date parsing, inputs that use information not yet published
+> at forecast time) and showed that a simple persistence baseline matches or beats the classifiers
+> one hour ahead. Version 2, now in progress, corrects these and reports results against that baseline.
+
 Individual project for *Machine Learning for Energy Markets Data Analysis* (KAIST Graduate School of Green Growth and Sustainability, autumn 2025). This repository is a cleaned version of the original course code: same data, same method and same models, rewritten as a pipeline that runs end to end with one command.
 
 ## Question
