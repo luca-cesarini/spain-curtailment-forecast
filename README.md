@@ -113,7 +113,7 @@ Results go to `results/metrics/` and `results/figures/`; `notebooks/results_over
 
 - **Measure curtailment, not negative prices.** Red Eléctrica publishes curtailment and technical-constraint redispatch volumes; these would make the target the thing the title promises.
 - **Make the corrected data handling the default:** local time converted to UTC, holidays flagged, and the documented ENTSO-E storage series instead of the untraceable daily file.
-- **Compare against a persistence baseline** ("the next hour looks like this hour"). Curtailment hours cluster, and the classifiers use lagged flags and the current price, so some of the 0.99 ROC-AUC may simply be persistence.
+- **Report every result against a persistence baseline** ("the next hour looks like this hour"). The version 2 review showed that persistence matches or beats the classifiers one hour ahead; version 2 will report all models against this baseline.
 - **Fix two feature definitions.** `curtailment_pressure` contains `curtailment_intensity.replace(0, 1)`, which adds 1 in every hour with a non-negative price; the mean wind direction is an arithmetic mean of angles, where a circular mean is correct.
 - **Rebuild the interconnection scenario.** "Interconnection −30%" scales the utilisation ratio, which models *less* congestion. A capacity cut should lower capacity and recompute utilisation.
 - **Test on more than one winter.** The test period has 54 events, all between January and March. In 2023-2025, March to May held 53% of all negative-price hours (April alone 257). Rolling-origin evaluation over the whole period would test the models in those months, and a tuned decision threshold (from precision-recall curves) would deal with the class imbalance.
